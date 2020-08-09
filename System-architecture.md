@@ -15,6 +15,3 @@ The following files contain necessary classes and methods used in the background
 
 The following files contain additional methods used in the other classes:
 * [Utils](../blob/master/app/src/main/java/com/example/findmyrepresentatives/Utils.kt) is a singelton that contains the method isValidPostalCode() which validates the format of the postal code provided by the user. Checking whether the postal code actually exists is done during the API call.
-
-The following is a state diagram showing the basic functionality of the app:
-![State diagram for Find My Representatives](https://github.com/OrenScheer/Find-My-Representatives/blob/master/stateDiagram.svg)
